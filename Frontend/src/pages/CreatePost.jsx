@@ -1,6 +1,5 @@
 import React from "react";
 import axios from "axios";
-import { Navigate } from "react-router";
 
 const CreatePost = () => {
   const handleSubmit = (e) => {

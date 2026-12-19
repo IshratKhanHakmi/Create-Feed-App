@@ -16,7 +16,7 @@ function App() {
         <Link to="/create-post">CREATE-POST</Link>
         <Link to="/feed">FEED</Link>
       </nav>
-      <Routes>
+      <Routes className='bg-sky-300 w-screen h-screen overflow-hidden'>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/create-post" element={<CreatePost />} />
